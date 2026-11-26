@@ -1,0 +1,38 @@
+# =====================================================================
+#  CONTENU ÉDITABLE — Risk Radar
+#  Modifiez ce fichier pour changer les textes, le logo, les images
+#  et les vidéos, sans toucher au code.
+#
+#  Médias acceptés pour image / video :
+#    - un fichier du repo :  "assets/images/hero.jpg"  ou  "assets/videos/demo.mp4"
+#    - une URL :             "https://..."  (YouTube fonctionne pour les vidéos)
+#  Laissez "" pour ne rien afficher.
+# =====================================================================
+
+[brand]
+name = "Risk Radar"
+tagline = "Cartographie des risques d'entreprise"
+logo = ""                # ex. "assets/images/logo.png"
+
+[hero]
+image = ""               # ex. "assets/images/hero.jpg"
+video = ""               # ex. "https://www.youtube.com/watch?v=..."
+
+[search]
+placeholder = "Nom de l'entreprise"
+button = "Analyser"
+
+[footer]
+text = "Usage interne — sources publiques uniquement"
+
+# ---------------------------------------------------------------------
+#  Sections libres affichées sous l'outil.
+#  Copiez-collez un bloc [[sections]] pour en ajouter.
+#  Supprimez-les tous pour une page minimale.
+# ---------------------------------------------------------------------
+
+# [[sections]]
+# title = "Méthode"
+# text = "Probabilité × impact business, de 1 à 20 chacun."
+# image = ""
+# video = ""
