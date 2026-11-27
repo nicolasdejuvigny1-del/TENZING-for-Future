@@ -1,6 +1,6 @@
 import streamlit as st
 
-from core.llm import MissingSecret, ask
+from core.llm import MissingSecret, ModelBusy, ask
 from ui.content import load_content, render_image, render_media
 from ui.theme import apply_theme
 
@@ -44,6 +44,8 @@ if run:
             st.write(answer)
         except MissingSecret as e:
             st.error(f"{e}. Ajoutez-le dans les secrets Streamlit.")
+        except ModelBusy as e:
+            st.warning(str(e))
         except Exception as e:
             st.error(f"Erreur de l'IA : {e}")
 
